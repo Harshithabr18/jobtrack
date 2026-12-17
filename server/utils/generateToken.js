@@ -1,0 +1,19 @@
+const jwt = require('jsonwebtoken');
+
+/**
+ * Generate a signed JWT for the given user ID.
+ * @param {string} userId
+ * @returns {string}
+ */
+const generateToken = (userId) => {
+  const secret = process.env.JWT_SECRET;
+  if (!secret) {
+    throw new Error('JWT_SECRET is not configured in environment variables.');
+  }
+
+  return jwt.sign({ id: userId }, secret, {
+    expiresIn: process.env.JWT_EXPIRES_IN || '7d',
+  });
+};
+
+module.exports = generateToken;
