@@ -326,14 +326,18 @@ npm run build
 
 ---
 
-## Screenshots & Demonstration
 
-*[Placeholder — Add screenshots of your running application (e.g., save images to `docs/screenshots/` and embed them below) or link a short demo recording before submitting.]*
 
-- **Login & Registration:** `![Login Page](docs/screenshots/login.png)`
-- **Dashboard & Status Distribution:** `![Dashboard](docs/screenshots/dashboard.png)`
-- **Applications Search & Filters:** `![Applications List](docs/screenshots/applications.png)`
-- **Application Details & Notes:** `![Application Details](docs/screenshots/details.png)`
+## 📸 Application Screenshots
+
+- **Login & Registration:**
+  ![Login Page](./jt%20signin.png)
+
+- **Dashboard & Statistics:**
+  ![Dashboard](./jt%20dashboard.png)
+
+- **Application Overview:**
+  ![Application](./jt%20app.png)
 
 ---
 
